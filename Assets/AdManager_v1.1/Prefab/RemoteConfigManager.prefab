@@ -85,6 +85,7 @@ MonoBehaviour:
   localMREC: 1
   localEnableAppOpenAD: 0
   localTestAds: 0
+  localEnableRateUs: 1
   localControllableBannerPosition: 2
   localMRECBannerPosition: 0
   localAdStrategyMode: 2

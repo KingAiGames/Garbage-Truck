@@ -88,7 +88,10 @@ namespace MangoMango.Advertisement
         // ── Navigation / fallback rules that used to be hard-coded branches.
         BackNavigationAds,
         ReturnToPreviousScreenAds,
-        RewardedFallbackToInterstitial
+        RewardedFallbackToInterstitial,
+
+        // ── Menu buttons.
+        EnableRateUs
     }
     public enum RCFloat
     {
@@ -137,6 +140,8 @@ namespace MangoMango.Advertisement
         public bool localMREC = true;
         public bool localEnableAppOpenAD = false;
         public bool localTestAds = false;
+        [Tooltip("Show the Rate Us button in the main menu.")]
+        public bool localEnableRateUs = true;
 
         [Header("Numbers (used until Remote Config provides them)")]
         [Tooltip("0 TopCenter, 1 BottomCenter, 2 TopLeft, 3 TopRight, 4 BottomLeft, 5 BottomRight")]
@@ -148,7 +153,7 @@ namespace MangoMango.Advertisement
         [Tooltip("1 Interstitial only, 2 Rewarded only, 3 Alternating (0 = legacy interstitial)")]
         public int localAdDeliveryType = 3;
         public int localEventAdFrequency = 1;
-        public int localSystemRewardedCoins = 0;
+        public int localSystemRewardedCoins = 500;
         public int localTimeBasedAdInt = 60;
         public float localLoadingTime = 3f;
 
@@ -466,6 +471,7 @@ namespace MangoMango.Advertisement
                 case RCBool.MREC: return localMREC;
                 case RCBool.EnableAppOpenAD: return localEnableAppOpenAD;
                 case RCBool.TestAds: return localTestAds;
+                case RCBool.EnableRateUs: return localEnableRateUs;
                 case RCBool.BackNavigationAds: return localBackNavigationAds;
                 case RCBool.ReturnToPreviousScreenAds: return localReturnToPreviousScreenAds;
                 case RCBool.RewardedFallbackToInterstitial: return localRewardedFallbackToInterstitial;

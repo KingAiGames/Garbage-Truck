@@ -43,6 +43,10 @@ public class GameManger : MonoBehaviour
         if(AdsManager.instance)
             AdsManager.instance.Show_GameplayStart_Ad();
 
+        // MainMenu reads this to play its loading overlay when returning from a level.
+        PlayerPrefs.SetInt("HasPlayedGame", 1);
+        PlayerPrefs.Save();
+
     }
 
     public void StartWork()

@@ -714,7 +714,8 @@ TopRightFixedBanner,bool,true
 MREC,bool,true
 EnableAppOpenAD,bool,true
 TimeBasedAdBool,bool,true
-ShowAdTimer,bool,true";
+ShowAdTimer,bool,true
+EnableRateUs,bool,true";
 
             EditorGUILayout.TextArea(csvContent, GUILayout.Height(220));
 
